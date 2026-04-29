@@ -1,0 +1,38 @@
+[
+  {
+    "id": "POS-V44477",
+    "nombre": "Taqueria El Bronco",
+    "plan": "anual",
+    "fechaInicio": "2026-04-13",
+    "vencimiento": "2027-04-13",
+    "activa": true,
+    "linkPago": "https://mpago.la/ejemplo-anual"
+  },
+  {
+    "id": "POS-NW6XF8",
+    "nombre": "Farmacia San Rafael",
+    "plan": "mensual",
+    "fechaInicio": "2026-04-18",
+    "vencimiento": "2026-05-18",
+    "activa": true,
+    "linkPago": "https://mpago.la/ejemplo-mensual"
+  },
+  {
+    "id": "POS-66ZMCQ",
+    "nombre": "Minimarket Don Pedro",
+    "plan": "mensual",
+    "fechaInicio": "2026-03-19",
+    "vencimiento": "2026-04-19",
+    "activa": false,
+    "linkPago": "https://mpago.la/ejemplo-mensual-2"
+  },
+  {
+    "id": "POS-GNQTDJ",
+    "nombre": "Abarrotes La Esperanza",
+    "plan": "prueba",
+    "fechaInicio": "2026-04-25",
+    "vencimiento": "2026-05-02",
+    "activa": true,
+    "linkPago": "https://mpago.la/ejemplo-mensual-3"
+  }
+]
